@@ -2,7 +2,7 @@
 
 **Ask your AI agent "Is this a good deal?" and get the real best price, without bias.**
 
-An open [Agent Skill](https://skills.sh) from [NineE](https://www.ninee.ai). It works with
+An open [Agent Skill](https://skills.sh) from NineE. It works with
 Claude, Claude Code, ChatGPT, Codex, Cursor, GitHub Copilot, Gemini CLI, Windsurf and other
 agents that support the Agent Skills format.
 
@@ -77,8 +77,7 @@ looks like.
 
 ## About
 
-Made by [NineE](https://www.ninee.ai), where you create your own AI shopping agent to
-discover, compare and decide, and buy directly from each brand's own store.
+NineE works like your own [AI personal shopper](https://www.ninee.ai). It finds, compares and shortlists products across fashion, beauty, electronics, home and more, then sends you to buy directly from each brand's own store, with no marketplace in between. NineE is free for shoppers on web, iOS and Android.
 
 ## License
 
